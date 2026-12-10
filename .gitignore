@@ -1,0 +1,11 @@
+# everything helmet.py and the figure scripts write
+out/
+out_scan/
+tmp/
+*.stl
+*.npz
+figures/*.pdf
+__pycache__/
+.venv/
+# head scans are personal data: keep them out of the repository
+*.obj
